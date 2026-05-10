@@ -1,4 +1,3 @@
-import type { Chapter } from '../data/chapters';
 import { chapters } from '../data/chapters';
 
 interface HomeProps {
